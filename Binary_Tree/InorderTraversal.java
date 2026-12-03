@@ -26,7 +26,6 @@ class Solution {
         if (root == null){
             return;
         }
-
         inorder(root.left, result);  
         result.add(root.val);       
         inorder(root.right, result);  
