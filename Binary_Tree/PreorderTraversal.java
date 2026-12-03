@@ -3,7 +3,8 @@ package Binary_Tree;
 import java.util.ArrayList;
 import java.util.List;
 
-class TreeNode {
+public class PreorderTraversal {
+    class TreeNode {
      int val;
      TreeNode left;
      TreeNode right;
@@ -16,7 +17,6 @@ class TreeNode {
      }
 }
 
-public class PreorderTraversal {
     public List<Integer> preorderTraversal(TreeNode root) {
        List<Integer> result = new ArrayList<>();
         preorder(root, result);

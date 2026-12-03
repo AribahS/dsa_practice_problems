@@ -2,7 +2,8 @@ package Binary_Tree;
 import java.util.ArrayList;
 import java.util.List;
 
-class TreeNode {
+public class InorderTraversal {
+    class TreeNode {
      int val;
      TreeNode left;
      TreeNode right;
@@ -14,8 +15,6 @@ class TreeNode {
          this.right = right;
     }
 }
-
-class Solution {
     public List<Integer> inorderTraversal(TreeNode root) {
        List<Integer> result = new ArrayList<>();
         inorder(root, result);

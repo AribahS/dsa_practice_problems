@@ -3,6 +3,7 @@ package Binary_Tree;
 import java.util.ArrayList;
 import java.util.List;
 
+public class PostorderTraversal {
 class TreeNode {
      int val;
      TreeNode left;
@@ -15,8 +16,6 @@ class TreeNode {
          this.right = right;
      }
     }
-public class PostorderTraversal {
-
     public List<Integer> postorderTraversal(TreeNode root) {
         List<Integer> result = new ArrayList<>();
         postorder(root,result);

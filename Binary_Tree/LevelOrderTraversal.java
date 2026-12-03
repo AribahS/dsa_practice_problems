@@ -7,7 +7,8 @@ Given the root of a binary tree, return the level order traversal of its nodes' 
 
 import java.util.*;
 
- class TreeNode {
+public class LevelOrderTraversal {
+    class TreeNode {
      int val;
      TreeNode left;
      TreeNode right;
@@ -19,7 +20,6 @@ import java.util.*;
         this.right = right;
      }
  }
-public class LevelOrderTraversal {
     public List<List<Integer>> levelOrder(TreeNode root) {
         List<List<Integer>> ans = new ArrayList<>();
         Queue<TreeNode> q = new LinkedList<>();

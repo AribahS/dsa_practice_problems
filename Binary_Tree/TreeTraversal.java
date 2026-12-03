@@ -3,14 +3,13 @@ package Binary_Tree;
 import java.util.ArrayList;
 import java.util.List;
 
-class TreeNode {
+public class TreeTraversal {
+    class TreeNode {
      int data;
      TreeNode left;
      TreeNode right;
-     TreeNode(int val) { data = val; left = null, right = null }
+     TreeNode(int val) { data = val; left = null; right = null; }
  }
-
-public class TreeTraversal {
     List<List<Integer>> treeTraversal(TreeNode root) {
         List<Integer> inorder=new ArrayList<>();
         List<Integer> preorder=new ArrayList<>();
