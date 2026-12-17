@@ -31,7 +31,7 @@ public class 3Sum {
                     j++;
                     k--;
                     while(j<k && nums[j]==nums[j-1]){
-                        continue;
+                        j++;
                     }
                     while(j<k && nums[k]==nums[k+1]){
                         k--;
